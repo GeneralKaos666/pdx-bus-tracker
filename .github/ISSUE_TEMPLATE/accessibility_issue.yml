@@ -1,0 +1,69 @@
+name: Accessibility issue
+description: Something is hard or impossible to use with a screen reader, large text, reduced motion, or a specific color theme.
+title: "[Accessibility]: "
+labels:
+  - accessibility
+body:
+  - type: markdown
+    attributes:
+      value: |
+        See [ACCESSIBILITY.md](https://github.com/GeneralKaos666/pdx-bus-tracker/blob/master/ACCESSIBILITY.md) for what the app
+        currently supports and for known limitations.
+  - type: textarea
+    id: barrier
+    attributes:
+      label: The barrier
+      description: What you tried to do, and where it stopped working.
+      placeholder: With TalkBack on, the countdown pill is announced as "button" and not as the minutes remaining.
+    validations:
+      required: true
+  - type: checkboxes
+    id: assistive-tech
+    attributes:
+      label: What were you using
+      options:
+        - label: TalkBack or another screen reader
+        - label: Large font size or display size
+        - label: Remove animations (reduced motion)
+        - label: Bold text or high-contrast text
+        - label: A specific color theme (accent, AMOLED, per-line badge colors)
+        - label: Switch access, voice access, or another input method
+        - label: None of these — a general accessibility concern
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: App version
+      description: Settings → About shows the version.
+      placeholder: 4.22.0
+    validations:
+      required: true
+  - type: input
+    id: android-version
+    attributes:
+      label: Android version
+      placeholder: Android 15
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device
+      placeholder: Pixel 8
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      description: What should be announced, shown, or focused instead?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or recordings
+      description: A screen recording with TalkBack audio is the most useful evidence.
+    validations:
+      required: false

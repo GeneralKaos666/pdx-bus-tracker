@@ -102,6 +102,10 @@ For a local smoke test without real credentials, build with `-PreleaseSigningFal
 
 PDX Bus Tracker collects no accounts, no analytics, and no advertising data. Location stays on your device, except that browsing nearby stops or planning a trip from where you are sends your coordinates to TriMet's public API to find stops and lines near you. Full details: [Privacy Policy](docs/privacy-policy.md).
 
+## Contributing
+
+Issues and pull requests are welcome. [CONTRIBUTING.md](CONTRIBUTING.md) covers the build, the checks a change must pass, and the module and code conventions. Report security problems privately as described in [SECURITY.md](SECURITY.md), never in a public issue. What the app supports for screen readers, large text, and reduced motion is in [ACCESSIBILITY.md](ACCESSIBILITY.md).
+
 ## License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE). Third-party libraries keep their own licenses; see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for the list. Basemap tiles come from [OpenFreeMap](https://openfreemap.org/) (OpenStreetMap data), with attribution shown in the app.

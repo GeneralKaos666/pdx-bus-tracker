@@ -1,0 +1,61 @@
+name: Feature request
+description: Suggest a change or a new capability for the app.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is awkward or missing today? Describe the situation, not the solution.
+      placeholder: When I plan a trip in the morning I have to re-enter the same start stop every time.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: What should the app do instead?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Other ways this could work, and why they are worse.
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where in the app
+      options:
+        - Arrivals
+        - Trip planner
+        - Stop search or nearby stops
+        - Lines browser
+        - Favorites or recents
+        - Home-screen widget
+        - Departure notifications
+        - Settings or theming
+        - Picture-in-picture
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: mockups
+    attributes:
+      label: Mockups or references
+      description: Images help. Do not paste TriMet's logos, maps, or brand artwork.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Confirmations
+      options:
+        - label: I searched existing issues and did not find the same request.
+          required: true
+        - label: This request does not require TriMet-branded artwork or TriMet's system map.
+          required: true

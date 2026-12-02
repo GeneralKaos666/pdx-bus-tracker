@@ -1,0 +1,88 @@
+name: Bug report
+description: Something in the app is broken or shows wrong information.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include your TriMet API key, signing keys, or any other credential in
+        this report. Security problems go through [SECURITY.md](https://github.com/GeneralKaos666/pdx-bus-tracker/blob/master/SECURITY.md),
+        not a public issue.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you saw, and what you expected instead.
+      placeholder: The arrivals list shows "No arrivals" for stop 1234 even though TriMet's site lists departures.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Home
+        2. Search for stop 1234
+        3. Open the stop
+        4. See "No arrivals"
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: App version
+      description: Settings → About shows the version.
+      placeholder: 4.22.0
+    validations:
+      required: true
+  - type: input
+    id: android-version
+    attributes:
+      label: Android version
+      placeholder: Android 15
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device
+      placeholder: Pixel 8
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where in the app
+      options:
+        - Arrivals
+        - Trip planner
+        - Stop search or nearby stops
+        - Lines browser
+        - Favorites or recents
+        - Home-screen widget
+        - Departure notifications
+        - Settings or theming
+        - Picture-in-picture
+        - Start-up or crash
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Screenshots or logs
+      description: Drag images here. Paste a logcat excerpt if the app crashed or misbehaved.
+      render: shell
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Confirmations
+      options:
+        - label: I searched existing issues and did not find the same report.
+          required: true
+        - label: I am not reporting a security vulnerability here.
+          required: true
