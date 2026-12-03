@@ -2,6 +2,7 @@ import com.android.build.api.artifact.SingleArtifact
 import com.android.build.api.variant.BuiltArtifact
 import com.android.build.api.variant.BuiltArtifacts
 import com.android.build.api.variant.BuiltArtifactsLoader
+import com.android.build.api.variant.HostTestBuilder
 import java.io.File
 import java.nio.file.Files
 import java.nio.file.StandardCopyOption
@@ -169,6 +170,15 @@ android {
         baseline = file("lint-baseline.xml")
     }
 
+    // AGP registers generate<Variant>ComposePreviewRunfiles for every Compose variant and
+    // fails configuration when unit tests exclude Android resources. Tests stay plain JUnit;
+    // this only puts the merged resources on the test classpath.
+    testOptions {
+        unitTests {
+            isIncludeAndroidResources = true
+        }
+    }
+
     packaging {
         resources {
             excludes += setOf(
@@ -204,6 +214,13 @@ if (providers.gradleProperty("publishToPlay").isPresent && !playCredentialsConfi
 }
 
 androidComponents {
+    // AGP 9.5 disables unit tests on release by default, yet it still registers
+    // generate<Variant>ComposePreviewRunfiles for every Compose variant and fails
+    // configuration when that variant has no unit test. Re-enable them so configuration works.
+    beforeVariants(selector().withBuildType("release")) { variant ->
+        variant.hostTests[HostTestBuilder.UNIT_TEST_TYPE]?.enable = true
+    }
+
     onVariants(selector().all()) { variant ->
         val renameTask = tasks.register(
             "renameApkFor${variant.name.replaceFirstChar { it.uppercase() }}",

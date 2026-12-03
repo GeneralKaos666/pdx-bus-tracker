@@ -1,3 +1,5 @@
+import com.android.build.api.variant.HostTestBuilder
+
 plugins {
     id("com.android.library")
     id("org.jetbrains.kotlin.plugin.compose")
@@ -19,6 +21,24 @@ android {
     lint {
         abortOnError = true
         baseline = file("lint-baseline.xml")
+    }
+
+    // AGP registers generate<Variant>ComposePreviewRunfiles for every Compose variant and
+    // fails configuration when unit tests exclude Android resources. Tests stay plain JUnit;
+    // this only puts the merged resources on the test classpath.
+    testOptions {
+        unitTests {
+            isIncludeAndroidResources = true
+        }
+    }
+}
+
+androidComponents {
+    // AGP 9.5 disables unit tests on release, yet it still creates
+    // generate<Variant>ComposePreviewRunfiles for every Compose variant and fails configuration
+    // when that variant has no unit test. Re-enable release host unit tests.
+    beforeVariants(selector().withBuildType("release")) { variant ->
+        variant.hostTests[HostTestBuilder.UNIT_TEST_TYPE]?.enable = true
     }
 }
 
