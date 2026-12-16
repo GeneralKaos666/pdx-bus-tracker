@@ -12,7 +12,7 @@ import java.nio.file.StandardCopyOption
 // the APK. Direct classpath deps so the submitted graph records patched versions.
 buildscript {
     dependencies {
-        classpath("com.google.guava:guava:33.7.2-jre")
+        classpath("com.google.guava:guava:33.8.0-jre")
         classpath("org.apache.httpcomponents:httpclient:4.5.14")
     }
 }
@@ -20,7 +20,7 @@ buildscript {
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.plugin.compose")
-    id("com.github.triplet.play") version "4.1.1"
+    id("com.github.triplet.play") version "4.1.2"
     id("org.jetbrains.kotlin.plugin.serialization") version "2.5.0-Beta2"
 }
 
@@ -272,15 +272,15 @@ dependencies {
     // AndroidX Core
     implementation("androidx.core:core:1.19.1")
     // Compose
-    implementation(platform("androidx.compose:compose-bom:2026.09.00"))
+    implementation(platform("androidx.compose:compose-bom:2026.12.00"))
     implementation("androidx.compose.ui:ui")
-    implementation("androidx.compose.material3:material3:1.5.0-beta02")
+    implementation("androidx.compose.material3:material3:1.6.0-alpha02")
     implementation("androidx.compose.material:material-icons-extended")
     implementation("androidx.compose.ui:ui-tooling-preview")
     implementation("androidx.activity:activity-compose:1.14.0-alpha03")
     implementation("androidx.compose.foundation:foundation")
     implementation("androidx.navigation:navigation-compose:2.10.2")
-    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.12.0")
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
     debugImplementation("androidx.compose.ui:ui-tooling")
 
     // UI
@@ -300,5 +300,5 @@ dependencies {
     // Testing
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.json:json:20260814")
-    testImplementation("net.danlew:android.joda:2.15.0")
+    testImplementation("net.danlew:android.joda:2.15.1")
 }
