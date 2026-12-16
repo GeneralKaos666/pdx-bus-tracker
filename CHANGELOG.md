@@ -1,3 +1,7 @@
+## What's New in v4.22.1
+
+- **A newer foundation underneath:** refreshed libraries and build tools, with the app now compiling against Android SDK 37.2. Nothing is meant to look different.
+
 ## What's New in v4.22.0
 
 - **The Lines tab looks like lines:** its tab icon is now a route sign instead of a map.
