@@ -21,7 +21,7 @@ plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.plugin.compose")
     id("com.github.triplet.play") version "4.1.1"
-    id("org.jetbrains.kotlin.plugin.serialization") version "2.5.0-Beta2"
+    id("org.jetbrains.kotlin.plugin.serialization") version "2.5.0"
 }
 
 // AGP's produceMergeComposeMapping tokenizer cannot parse the compiler-generated
