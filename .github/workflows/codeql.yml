@@ -40,18 +40,18 @@ jobs:
           persist-credentials: false
 
       - name: Initialize CodeQL
-        uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+        uses: github/codeql-action/init@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
         with:
           languages: ${{ matrix.language }}
           build-mode: ${{ matrix.build-mode }}
 
       - name: Perform CodeQL Analysis
-        uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+        uses: github/codeql-action/analyze@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
         with:
           category: "/language:${{ matrix.language }}"
 
-# java-kotlin is deliberately not analyzed. CodeQL 2.27.6 ships Kotlin extractor
-# baselines up to Kotlin 2.4.0, and this repo builds with 2.5.0-Beta2. The extractor
+# java-kotlin is deliberately not analyzed. CodeQL 2.27.7 ships Kotlin extractor
+# baselines up to Kotlin 2.4.20, and this repo builds with 2.5.0-Beta2. The extractor
 # attaches and starts extraction, then fails on every file with
 #
 #   java.lang.NoSuchMethodError: 'void
