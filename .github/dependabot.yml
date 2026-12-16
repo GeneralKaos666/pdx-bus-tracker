@@ -6,6 +6,10 @@ updates:
       interval: "weekly"
     commit-message:
       prefix: "ci"
+    groups:
+      github-actions-deps:
+        patterns:
+          - "*"
 
   - package-ecosystem: "gradle"
     directory: "/"
@@ -14,9 +18,6 @@ updates:
     commit-message:
       prefix: "build"
     groups:
-      gradle-minor-and-patch:
+      gradle-deps:
         patterns:
           - "*"
-        update-types:
-          - "minor"
-          - "patch"
