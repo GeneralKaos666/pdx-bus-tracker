@@ -35,7 +35,7 @@ PDX Bus Tracker is an unofficial, community-built app. It is not affiliated with
 
 - Android 12 or newer (minSdk 31)
 - JDK 21
-- Android SDK platform 37
+- Android SDK platform 37.2
 
 ## Architecture
 
@@ -52,7 +52,7 @@ There are no ViewModels, no DI framework, and no Room. Screens keep their own st
 
 ## Building
 
-1. **Prerequisites:** JDK 21 and Android SDK platform 37.
+1. **Prerequisites:** JDK 21 and Android SDK platform 37.2.
 2. **Get an API key.** Register for a free key at [developer.trimet.org](https://developer.trimet.org/appid/registration/). You only need it for real-time data; the app builds fine without one.
 3. **Set the key** (either works):
    ```sh

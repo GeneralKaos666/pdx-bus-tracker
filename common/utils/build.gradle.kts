@@ -4,7 +4,11 @@ plugins {
 
 android {
     namespace = "com.trimettransit.tracker.util"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
+    }
 
     defaultConfig {
         minSdk = 31
@@ -22,10 +26,10 @@ android {
 }
 
 dependencies {
-    implementation("net.danlew:android.joda:2.15.0")
+    implementation("net.danlew:android.joda:2.15.1")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0")
 
     // Testing
     testImplementation("junit:junit:4.13.2")
-    testImplementation("net.danlew:android.joda:2.15.0")
+    testImplementation("net.danlew:android.joda:2.15.1")
 }

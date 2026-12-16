@@ -25,7 +25,7 @@ There are no ViewModels, DI framework, or Room. Screens keep UI state with `reme
 
 ## Build, test, and lint
 
-The supported local environment is Termux with JDK 21 and Android SDK platform 37. Use the repository Gradle wrapper:
+The supported local environment is Termux with JDK 21 and Android SDK platform 37.2. Use the repository Gradle wrapper:
 
 ```sh
 # Debug APK
@@ -61,7 +61,7 @@ Its canonical editable state is `app-store-screenshots.json`; uploaded screensho
 ## Code and dependency conventions
 
 - Use the existing inline dependency versions in each module; there is no version catalog.
-- Android modules target/compile SDK 37, require min SDK 31, and compile with Java 21.
+- Android modules target SDK 37 / compile SDK 37.2, require min SDK 31, and compile with Java 21.
 - Use `org.maplibre.gl:android-sdk-opengl`, not the Vulkan-only `android-sdk` artifact. MapLibre integration belongs in `common:map`.
 - Shared arrival behavior belongs in `common/model` helpers. Preserve `arrivalKey`/`dedupeArrivals` so phone and widget lists cannot produce duplicate keys.
 - Detour data uses the API's singular `"route"` field first, with `"routes"` only as a compatibility fallback. Detour filtering is per route; do not restore a global alerts strip.
