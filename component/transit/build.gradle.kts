@@ -11,7 +11,11 @@ val trimetApiKey = (project.findProperty("TRIMET_API_KEY") ?: System.getenv("TRI
 
 android {
     namespace = "com.trimettransit.tracker.transit"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
+    }
 
     defaultConfig {
         minSdk = 31
@@ -46,12 +50,12 @@ dependencies {
     implementation(project(":common:utils"))
     implementation(project(":common:model"))
     implementation("com.squareup.okhttp3:okhttp:5.5.1")
-    implementation("net.danlew:android.joda:2.15.0")
+    implementation("net.danlew:android.joda:2.15.1")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0")
     implementation("com.jakewharton.timber:timber:5.0.1")
 
     // Testing
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.json:json:20260814")
-    testImplementation("net.danlew:android.joda:2.15.0")
+    testImplementation("net.danlew:android.joda:2.15.1")
 }

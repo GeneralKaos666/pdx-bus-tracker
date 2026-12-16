@@ -25,7 +25,7 @@ can be agreed before code is written.
 
 ## Development setup
 
-- JDK 21 and Android SDK platform 37, plus `minSdk` 31 for running the app.
+- JDK 21 and Android SDK platform 37.2, plus `minSdk` 31 for running the app.
 - Build with the repository wrapper, not a system Gradle.
 - The TriMet API key is optional for compiling. Real-time data needs a free key
   from [developer.trimet.org](https://developer.trimet.org/appid/registration/).

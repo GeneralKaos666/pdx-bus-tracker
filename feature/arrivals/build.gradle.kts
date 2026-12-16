@@ -7,7 +7,11 @@ plugins {
 
 android {
     namespace = "com.trimettransit.tracker.feature.arrivals"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
+    }
 
     defaultConfig {
         minSdk = 31
@@ -56,6 +60,6 @@ dependencies {
     implementation("androidx.core:core:1.19.1")
     implementation("androidx.core:core-ktx:1.19.1")
     implementation("androidx.preference:preference:1.2.1")
-    implementation("net.danlew:android.joda:2.15.0")
+    implementation("net.danlew:android.joda:2.15.1")
     implementation("com.jakewharton.timber:timber:5.0.1")
 }

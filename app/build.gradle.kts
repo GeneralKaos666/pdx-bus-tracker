@@ -12,7 +12,7 @@ import java.nio.file.StandardCopyOption
 // the APK. Direct classpath deps so the submitted graph records patched versions.
 buildscript {
     dependencies {
-        classpath("com.google.guava:guava:33.7.2-jre")
+        classpath("com.google.guava:guava:33.8.0-jre")
         classpath("org.apache.httpcomponents:httpclient:4.5.14")
     }
 }
@@ -103,7 +103,11 @@ abstract class PrintVersionCodeTask : DefaultTask() {
 
 android {
     namespace = "com.trimettransit.tracker"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
+    }
 
     defaultConfig {
         applicationId = "com.trimettransit.tracker"
@@ -280,7 +284,7 @@ dependencies {
     implementation("androidx.activity:activity-compose:1.14.0-alpha03")
     implementation("androidx.compose.foundation:foundation")
     implementation("androidx.navigation:navigation-compose:2.10.2")
-    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.12.0")
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
     debugImplementation("androidx.compose.ui:ui-tooling")
 
     // UI
@@ -300,5 +304,5 @@ dependencies {
     // Testing
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.json:json:20260814")
-    testImplementation("net.danlew:android.joda:2.15.0")
+    testImplementation("net.danlew:android.joda:2.15.1")
 }
