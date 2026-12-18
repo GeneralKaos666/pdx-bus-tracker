@@ -31,6 +31,10 @@ PDX Bus Tracker is an unofficial, community-built app. It is not affiliated with
 | <img src="docs/screenshots/play-phone-05-favorites.png" width="190" alt="Favorites"> | <img src="docs/screenshots/play-phone-06-recents.png" width="190" alt="Recents"> | <img src="docs/screenshots/play-phone-07-trip-results.png" width="190" alt="Trip results"> | <img src="docs/screenshots/play-phone-08-settings.png" width="190" alt="Settings"> |
 | Favorites | Recents | Trip results | Settings |
 
+## Closed alpha
+
+PDX Bus Tracker is in closed alpha on Google Play. To join, email **xkiller1177@gmail.com** from the Google account you use for Play, and ask for an invitation.
+
 ## Requirements
 
 - Android 12 or newer (minSdk 31)
