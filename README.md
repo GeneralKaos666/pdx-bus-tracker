@@ -33,7 +33,7 @@ PDX Bus Tracker is an unofficial, community-built app. It is not affiliated with
 
 ## Closed alpha
 
-PDX Bus Tracker is in closed alpha on Google Play. To join, email **xkiller1177@gmail.com** from the Google account you use for Play, and ask for an invitation.
+PDX Bus Tracker is in closed alpha on Google Play. To join, email **xkiller1177@gmail.com** from the Google account you use for Play, and ask for an invitation. Google Play requires 12 active testers who stay opted into testing for 2 weeks, so please keep the app installed and testing enabled for at least two weeks.
 
 ## Requirements
 
