@@ -51,12 +51,12 @@ dependencies {
     implementation("com.jakewharton.timber:timber:5.0.1")
     implementation(platform("androidx.compose:compose-bom:2026.12.00"))
     implementation("androidx.compose.ui:ui")
-    implementation("androidx.compose.material3:material3:1.6.0-alpha02")
+    implementation("androidx.compose.material3:material3:1.6.0-alpha03")
     implementation("androidx.compose.material:material-icons-extended")
     implementation("androidx.compose.foundation:foundation")
     implementation("androidx.activity:activity-compose:1.14.0-alpha03")
-    implementation("androidx.core:core:1.19.1")
-    implementation("androidx.core:core-ktx:1.19.1")
+    implementation("androidx.core:core:1.20.0")
+    implementation("androidx.core:core-ktx:1.20.0")
     implementation("com.materialkolor:material-kolor:5.0.1")
 
     // Testing
