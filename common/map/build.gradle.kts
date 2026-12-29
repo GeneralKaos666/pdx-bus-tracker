@@ -53,5 +53,5 @@ dependencies {
     implementation("androidx.core:core:1.20.0")
     implementation("androidx.core:core-ktx:1.20.0")
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.10.0")
-    implementation("org.maplibre.gl:android-sdk-opengl:13.8.0")
+    implementation("org.maplibre.gl:android-sdk-opengl:13.8.1")
 }
